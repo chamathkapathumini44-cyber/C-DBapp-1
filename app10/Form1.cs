@@ -78,7 +78,7 @@ namespace app10
 
                 MySqlCommand sqlcmd = new MySqlCommand(insertSQL, connection);
                 sqlcmd.ExecuteNonQuery();
-                MessageBox.Show("New Record Added");
+                MessageBox.Show("New Record Added successfully");
 
                 this.getAllRecords();
                 this.calltoDGV();
